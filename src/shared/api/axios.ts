@@ -1,0 +1,9 @@
+import axios from "axios";
+
+export const api = axios.create({
+  baseURL: process.env.EXPO_PUBLIC_API_URL,
+  timeout: 10000,
+  headers: {
+    Authorization: `Bearer 550e8400-e29b-41d4-a716-446655440000`,
+  },
+});
